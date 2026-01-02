@@ -3,13 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="./src/style.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + TS</title>
+    <title>Extractor de imágenes</title>
   </head>
   <body>
     <div id="app">
-      <h1>TypeScript Sandbox</h1>
+      <h1>Introduzca el código</h1>
+      <textarea rows="20" cols="55" id="input-extraer"></textarea>
+      <div class="container-botones">
+        <button id="btn-extraer">Extraer imágenes</button>
+        <button id="btn-limpiar">Limpiar</button>
+      </div>
+      <div id="contenedor-links"></div>
     </div>
-    <script type="module" src="/src/main.ts"></script>
+    <script type="module" src="/src/extraccion.ts"></script>
   </body>
 </html>
